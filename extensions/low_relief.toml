@@ -1,0 +1,21 @@
+id = "low_relief"
+version = "1.0"
+author = "Phillip Edwards (Eddy)"
+author_url = "https://github.com/eddy-99"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo"
+download = "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/db906292de553144eb2acbc48df6a8aa95e2b897/plugins/3D_Eddys/ed3d_low_relief.py"
+sha256 = "5b44eaeabf0929ad47259ee84aa774b3153a97287b98260c7a9e068776c01a12"
+ingetrazo = "0.5.11"
+tags = ["architecture"]
+screenshot = "low_relief.webp"
+
+[name]
+es = "Bajorrelieve 3D"
+en = "3D Low Relief"
+pt = "Baixo-relevo 3D"
+
+[summary]
+es = "Corta cualquier edificio en un modelo en bajorrelieve para colocar contra el fondo: conserva la fachada, la trasera o ambas, cada pieza cortada y rellena, lista para imprimir."
+en = "Cut any building into a low relief model to stand against a backscene: keep the front, the back or both, with every part cut and filled solid, ready to print."
+pt = "Corta qualquer edifício num modelo em baixo-relevo para encostar ao cenário de fundo: mantém a frente, as traseiras ou ambas, cada peça cortada e preenchida, pronta a imprimir."
