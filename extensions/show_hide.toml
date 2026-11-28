@@ -1,0 +1,21 @@
+id = "show_hide"
+version = "1.0"
+author = "Phillip Edwards (Eddy)"
+author_url = "https://github.com/eddy-99"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo"
+download = "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/db906292de553144eb2acbc48df6a8aa95e2b897/plugins/3D_Eddys/ed3d_show_hide.py"
+sha256 = "295b4b120a27b1146c7834ff1ee74351d4144f8be2c77cadf3b9dabd528af14b"
+ingetrazo = "0.5.11"
+tags = ["productivity"]
+screenshot = "show_hide.webp"
+
+[name]
+es = "Mostrar / ocultar 3D"
+en = "3D Show / Hide"
+pt = "Mostrar / ocultar 3D"
+
+[summary]
+es = "Una ventana pequeña con pestañas para mostrar u ocultar de un clic las partes de tu edificio: muros, suelos, ventanas, puertas, escaparates, tejado, tejas, estructura, chimeneas y canalones, planta por planta."
+en = "One small window with tabs to show or hide the parts of your building in one click: walls, floors, windows, doors, shop fronts, roof, tiles, frame, chimneys and gutters, floor by floor."
+pt = "Uma pequena janela com separadores para mostrar ou ocultar com um clique as partes do teu edifício: paredes, pisos, janelas, portas, montras, telhado, telhas, estrutura, chaminés e caleiras, piso a piso."
