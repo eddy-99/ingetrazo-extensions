@@ -1,0 +1,21 @@
+id = "photo_to_building"
+version = "1.0"
+author = "Phillip Edwards (Eddy)"
+author_url = "https://github.com/eddy-99"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo"
+download = "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0615378af10738e6477f99f0b21b240825540694/plugins/3D_Eddys/ed3d_photo_to_building.py"
+sha256 = "584118452829423257b36122b8caf7544e513143749e0de15a4b87bb62126416"
+ingetrazo = "0.5.11"
+tags = ["architecture"]
+screenshot = "photo_to_building.webp"
+
+[name]
+es = "De foto a edificio 3D"
+en = "3D Photo to Building"
+pt = "De foto a edifício 3D"
+
+[summary]
+es = "Convierte la foto de un edificio real en un modelo listo para imprimir: muros, ventanas, puertas, miradores y tejado. Necesita Planta 3D y Huecos 3D (instálalos primero). Blender es opcional."
+en = "Turn a photo of a real building into a print-ready model: walls, windows, doors, bays and roof. Needs 3D Floor Plan and 3D Openings (install them first). Blender is optional, for matching the photo."
+pt = "Transforma a foto de um edifício real num modelo pronto a imprimir: paredes, janelas, portas, marquises e telhado. Precisa de Planta 3D e Vãos 3D (instala-os primeiro). O Blender é opcional."
