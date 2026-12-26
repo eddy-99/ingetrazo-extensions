@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-26T12:44Z",
+ "generated": "2026-12-26T20:46Z",
  "tags": [
   "analysis",
   "architecture",
@@ -452,13 +452,13 @@
   },
   {
    "id": "plugins_toolbar",
-   "version": "3.83",
+   "version": "3.85",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/17efb027fd5270703ca30dba0892d1258da8b110/plugins/3D_Eddys/ed3d_plugins_toolbar.py",
-   "sha256": "5ae15c36a994d42ccef7f3e3951eefe03f94aa1c5c077e73475e94e7d804052b",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/3183abb31bc08f44b90ea09a19bd679b286e9a7a/plugins/3D_Eddys/ed3d_plugins_toolbar.py",
+   "sha256": "0196ada56c9360f4d20ac8723098fa61840509df1d4127581e6d6fd8ee86d673",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -476,7 +476,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-12-23T12:58Z",
+   "updated_at": "2026-12-26T20:46Z",
    "screenshot_sha": "f8ac91d11b01ea0b",
    "thumb": "plugins_toolbar.webp"
   },
@@ -2219,13 +2219,13 @@
   },
   {
    "id": "brick_block_studio",
-   "version": "2.17",
+   "version": "2.18",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/17efb027fd5270703ca30dba0892d1258da8b110/plugins/3D_Eddys/ed3d_brick_block_studio.py",
-   "sha256": "33221bf1b73d3af68791abbe4ae8d3230bb4b98389cf4777d1fe4c485782f738",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/3183abb31bc08f44b90ea09a19bd679b286e9a7a/plugins/3D_Eddys/ed3d_brick_block_studio.py",
+   "sha256": "d2f60d5163677358e15996b0de6886de42e76971ed99fd3651ecf3d91df5ba1c",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture",
@@ -2244,7 +2244,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-12-23T12:58Z",
+   "updated_at": "2026-12-26T20:46Z",
    "screenshot_sha": "30b72debad88df1d",
    "thumb": "brick_block_studio.webp"
   },
@@ -3677,13 +3677,13 @@
   },
   {
    "id": "show_hide",
-   "version": "1.2",
+   "version": "2.28",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/a0701db516f0fc7155d792e4c70f65aa3ffa6214/plugins/3D_Eddys/ed3d_show_hide.py",
-   "sha256": "debad1cd83f687e60d420bba2a270a6335421724467463c68280da488b6d60dc",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/3183abb31bc08f44b90ea09a19bd679b286e9a7a/plugins/3D_Eddys/ed3d_show_hide.py",
+   "sha256": "b1a1fd9a0ce615ad206bdd338189beee49cb7a4af90ffcc98515a104cdf12cb5",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -3701,7 +3701,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-29T09:29Z",
-   "updated_at": "2026-12-12T04:26Z",
+   "updated_at": "2026-12-26T20:46Z",
    "screenshot_sha": "54961764059130ed",
    "thumb": "show_hide.webp"
   },
